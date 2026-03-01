@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trading Platform Access</title>
+  <meta name="description" content="Access online trading tools and learn about leveraged trading risks." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111827;
+      --muted:#9ca3af;
+      --text:#f9fafb;
+      --accent:#f5c400; /* gold */
+      --line:rgba(255,255,255,.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;
+      background:radial-gradient(900px 450px at 20% 10%, rgba(245,196,0,.12), transparent),
+                 radial-gradient(900px 450px at 80% 30%, rgba(59,130,246,.10), transparent),
+                 var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit}
+    .wrap{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
+    .topbar{
+      display:flex;align-items:center;justify-content:space-between;gap:14px;
+      padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(17,24,39,.35);
+      backdrop-filter: blur(8px);
+    }
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+    .badge{
+      font-size:12px;color:#111;background:var(--accent);
+      padding:4px 10px;border-radius:999px;font-weight:700
+    }
+    .nav{display:flex;gap:10px;flex-wrap:wrap}
+    .nav a{
+      text-decoration:none;font-size:13px;color:var(--muted);
+      padding:8px 10px;border-radius:12px;border:1px solid transparent;
+    }
+    .nav a:hover{border-color:var(--line);color:var(--text)}
+    .hero{padding:34px 2px 18px;display:grid;grid-template-columns:1.25fr .75fr;gap:18px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+    h1{margin:0;font-size:42px;line-height:1.08}
+    @media(max-width:600px){h1{font-size:32px}}
+    .lead{margin:14px 0 0;color:var(--muted);font-size:16px;line-height:1.7}
+    .panel{
+      border:1px solid var(--line);border-radius:18px;background:rgba(17,24,39,.45);
+      padding:18px;backdrop-filter: blur(10px);
+    }
+    .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .kpi{
+      border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(11,15,20,.35)
+    }
+    .kpi .t{font-size:12px;color:var(--muted)}
+    .kpi .v{margin-top:6px;font-size:18px;font-weight:700}
+    .cta{
+      margin-top:14px;display:flex;gap:10px;flex-wrap:wrap
+    }
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:12px 16px;border-radius:14px;border:1px solid var(--line);
+      text-decoration:none;font-weight:700;font-size:14px;
+      background:rgba(255,255,255,.04);
+    }
+    .btn.primary{
+      background:var(--accent);color:#111;border-color:transparent;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{
+      border:1px solid var(--line);border-radius:18px;padding:16px;background:rgba(17,24,39,.35)
+    }
+    .card h3{margin:0 0 8px;font-size:16px}
+    .card p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+    .notice{
+      margin-top:16px;border:1px dashed rgba(245,196,0,.35);border-radius:18px;
+      padding:14px;background:rgba(245,196,0,.06);color:rgba(249,250,251,.92)
+    }
+    .notice small{color:var(--muted)}
+    .footer{
+      margin-top:22px;color:var(--muted);font-size:12px;line-height:1.6
+    }
+    .tiny{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="topbar">
+      <div class="brand">
+        <span style="width:12px;height:12px;border-radius:4px;background:var(--accent);display:inline-block"></span>
+        Trading Portal
+        <span class="badge">Partner</span>
+      </div>
+      <div class="nav">
+        <a href="#highlights">Highlights</a>
+        <a href="#risk">Risk</a>
+        <a href="#access">Access</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <h1>Access a Modern Trading Experience</h1>
+        <p class="lead">
+          Explore online trading tools and market access. Use the button below to continue to the platform.
+        </p>
+
+        <div class="cta" id="access">
+          <!-- ✅ Replace this with your affiliate/onelink -->
+          <a class="btn primary" href="https://one.exnessonelink.com/a/xtuwuqe0q5"
+             target="_blank" rel="nofollow sponsored noopener">
+            Continue to Platform →
+          </a>
+          <a class="btn" href="#risk">Read Risk Warning</a>
+        </div>
+
+        <div class="notice" id="risk">
+          <strong>Risk warning:</strong> Trading leveraged products (Forex/CFDs) involves significant risk and may not be
+          suitable for all investors. You may lose more than your initial investment.
+          <div class="tiny" style="margin-top:8px">
+            This is an informational partner page and is not the official website of any broker.
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="kpis">
+          <div class="kpi">
+            <div class="t">Execution</div>
+            <div class="v">Fast routing</div>
+          </div>
+          <div class="kpi">
+            <div class="t">Access</div>
+            <div class="v">Multi-asset</div>
+          </div>
+          <div class="kpi">
+            <div class="t">Tools</div>
+            <div class="v">MT4 / MT5</div>
+          </div>
+          <div class="kpi">
+            <div class="t">Support</div>
+            <div class="v">24/7 help</div>
+          </div>
+        </div>
+        <p class="tiny" style="margin:12px 2px 0">
+          Tip: Avoid promises of profit in ads. Keep copy educational for better compliance.
+        </p>
+      </aside>
+    </section>
+
+    <section class="grid" id="highlights">
+      <div class="card">
+        <h3>Competitive Trading Costs</h3>
+        <p>Clear trading conditions and cost awareness for informed decisions.</p>
+      </div>
+      <div class="card">
+        <h3>Secure Account Access</h3>
+        <p>Use secure sign-in and responsible account management practices.</p>
+      </div>
+      <div class="card">
+        <h3>Beginner-Friendly Flow</h3>
+        <p>Simple steps to reach the platform and explore instruments.</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      © <span id="y"></span> Trading Portal. This page may contain partner links. <br/>
+      It is provided for informational purposes only and does not constitute investment advice.
+    </div>
+
+  </div>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
