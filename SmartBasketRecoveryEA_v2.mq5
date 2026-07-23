@@ -178,6 +178,12 @@ void CreateInitialStopOrders() {
     
     // Create SELL STOP order
     if (trade.SellStop(LotSize, sellStopPrice, _Symbol, 0, 0)) {
+        mainOrders[mainOrderCount].ticketNumber = trade.ResultOrder();
+        mainOrders[mainOrderCount].entryPrice = sellStopPrice;
+        mainOrders[mainOrderCount].orderType = 0; // MAIN
+        mainOrders[mainOrderCount].profitTarget = MainOrderTP;
+        mainOrders[mainOrderCount].isActive = true;
+        mainOrderCount++;
         LogMessage("✅ SELL STOP created - Ticket: " + IntegerToString(trade.ResultOrder()));
     } else {
         LogMessage("❌ Failed to create SELL STOP: " + trade.ResultRetcodeDescription());
