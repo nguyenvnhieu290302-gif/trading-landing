@@ -146,7 +146,7 @@ void UpdateBasketStatus() {
         basketStartTime = TimeCurrent();
     }
     
-    if (enableLogging) {
+    if (EnableLogging) {
         LogMessage("📊 Basket Status - Profit: " + DoubleToString(basketProfit, 2) + 
                    " USD | Active Orders: " + IntegerToString(activeOrderCount));
     }
@@ -272,7 +272,7 @@ void LogMessage(string message) {
     
     Print(fullMessage);
     
-    if (enableLogging) {
+    if (EnableLogging) {
         int fileHandle = FileOpen("SmartBasket_EA_Log.txt", FILE_READ | FILE_WRITE | FILE_TXT);
         if (fileHandle != INVALID_HANDLE) {
             FileSeek(fileHandle, 0, SEEK_END);
